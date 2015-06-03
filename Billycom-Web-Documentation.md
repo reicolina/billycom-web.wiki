@@ -1,5 +1,6 @@
 ### Topics
-1. Billycom Web architecture (needs documentation)
-2. Setting up your account (needs documentation)
-3. Adding clients (needs documentation)
-4. [Generating bills](https://github.com/reinaldo13/billycom-web/wiki/Generating-Bills)
+* Billycom Web architecture (needs documentation)
+* [Creating a Company Account](https://github.com/reinaldo13/billycom-web/wiki/Create-a-Company-Account)
+* Setting up your account (needs documentation)
+* Adding clients (needs documentation)
+* [Generating bills](https://github.com/reinaldo13/billycom-web/wiki/Generating-Bills)
